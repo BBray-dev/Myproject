@@ -1,0 +1,18 @@
+body{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    color:red;
+    font-size: 50px;
+    text-align: center;
+}
+h2{
+    color:red;
+    font-size: 50px;
+    text-align: center;
+}
+p{
+color:azure;
+font-size: 14px;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css grid</title>
+    <style>
+        .wrapper{
+            display: grid;
+            grid-template-columns: 70% 30%;
+            /*
+            grid-column-gap: 1em;
+            grid-row-gap: 1em;*/
+            grid-gap: 1em;
+        }
+        .wrapper > div {
+            background-color:lightskyblue;
+            padding: 1em;
+        }
+        .wrapper > div :nth-child(1){
+           background: darkblue; 
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quae rerum voluptatem distinctio, accusantium repudiandae magni possimus ut, quod atque aperiam incidunt laboriosam recusandae et veniam, quasi necessitatibus molestias cum cupiditate eaque maiores? Ratione facere nam, praesentium nisi eligendi at unde placeat. Laborum quae iure eius, eligendi nihil eaque veritatis.
+        </div>
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas modi, aspernatur cupiditate accusamus repellendus at corrupti vitae quis eum, fuga reprehenderit ducimus impedit cum dolor nulla perspiciatis mollitia incidunt minus? Recusandae minima, consectetur neque voluptatum rerum et architecto cupiditate qui nihil dolorum molestias ea ipsa! Minima harum porro, iure illo quo amet, provident cum, dolorum iusto libero dolorem aspernatur debitis eaque illum adipisci inventore ducimus nostrum officiis. Repudiandae nobis vel odit voluptate sequi culpa provident eveniet, fugit eos quasi rerum aperiam velit adipisci dignissimos ea, sed harum expedita amet accusamus accusantium aut autem dolore! Aliquam iusto excepturi eos culpa repudiandae.
+        </div>
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente quae rerum voluptatem distinctio, accusantium repudiandae magni possimus ut, quod atque aperiam incidunt laboriosam recusandae et veniam, quasi necessitatibus molestias cum cupiditate eaque maiores? Ratione facere nam, praesentium nisi eligendi at unde placeat. Laborum quae iure eius, eligendi nihil eaque veritatis.
+        </div>
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas modi, aspernatur cupiditate accusamus repellendus at corrupti vitae quis eum, fuga reprehenderit ducimus impedit cum dolor nulla perspiciatis mollitia incidunt minus? Recusandae minima, consectetur neque voluptatum rerum et architecto cupiditate qui nihil dolorum molestias ea ipsa! Minima harum porro, iure illo quo amet, provident cum, dolorum iusto libero dolorem aspernatur debitis eaque illum adipisci inventore ducimus nostrum officiis. Repudiandae nobis vel odit voluptate sequi culpa provident eveniet, fugit eos quasi rerum aperiam velit adipisci dignissimos ea, sed harum expedita amet accusamus accusantium aut autem dolore! Aliquam iusto excepturi eos culpa repudiandae.
+        </div>
+    </div>
+</body>
+</html>

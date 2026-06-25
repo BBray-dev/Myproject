@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <style>
+        @media(min-width:768px){
+            .container{
+        display: flex;
+        /*align-items: flex-end;
+        align-items: flex-start;
+        align-items: center;
+        flex-direction: column;*/
+
+    }
+    .container-2{
+        display: flex;
+        /*align-items: stretch;
+        flex-direction: row;*/
+        /*justify-content: center;
+        justify-content:start;
+        justify-content: end;*/
+        justify-content: space-between;
+    }
+        }
+        .container-3{
+            display: flex;
+            justify-content: space-between;
+            /*flex-wrap: wrap;*/
+        }
+    
+    .container div,.container-2 div , .container-3 div{
+        border: 1px red solid;
+        padding: 10px;
+        
+    }
+    .box1{
+        flex: 2;
+        order: 2;
+    } 
+    .box2{
+        flex: 1;
+        order: 3;
+    }
+    .box3{
+        flex: 1;
+        order: 1;
+    }
+    .grap{
+       /* width: 33.3%;*/
+       /*width: 27%;*/
+       flex-basis: 27%;
+       
+    }
+    .grapy{
+        flex-basis: 125;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">
+            <h3>box 1</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime, fuga.</p>
+        </div>
+        <div class="box2">
+            <h3>box 2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae, placeat!</p>
+        </div>
+        <div class="box3">
+            <h3>box 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Autem, temporibus.</p>
+        </div>
+    </div>
+    <div class="container-2">
+        <div class="grap">
+            <h3>box 4</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, minus necessitatibus reprehenderit est quaerat ullam? Laboriosam tenetur perferendis porro molestiae.</p>
+        </div>
+        <div class="grap">
+            <h3>box 5</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda facere eius reiciendis quo corporis animi officia nulla quidem minima quas.</p>
+        </div>
+        <div class="grap">
+            <h3>box 6</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias quidem eius deleniti error nemo sunt adipisci dolorem excepturi impedit officia?</p>
+        </div>
+    </div>
+     <div class="container-3">
+        <div class="grapy">
+            <h3>box 7</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, minus necessitatibus reprehenderit est quaerat ullam? Laboriosam tenetur perferendis porro molestiae.</p>
+        </div>
+        <div class="grapy">
+            <h3>box 8</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda facere eius reiciendis quo corporis animi officia nulla quidem minima quas.</p>
+        </div>
+        <div class="grapy">
+            <h3>box 9</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias quidem eius deleniti error nemo sunt adipisci dolorem excepturi impedit officia?</p>
+        </div>
+        <div class="grapy">
+            <h3>box 10</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, minus necessitatibus reprehenderit est quaerat ullam? Laboriosam tenetur perferendis porro molestiae.</p>
+        </div>
+        <div class="grapy">
+            <h3>box 11</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda facere eius reiciendis quo corporis animi officia nulla quidem minima quas.</p>
+        </div>
+        <div class="grapy">
+            <h3>box 12</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias quidem eius deleniti error nemo sunt adipisci dolorem excepturi impedit officia?</p>
+        </div>
+    </div>
+</body>
+</html>
